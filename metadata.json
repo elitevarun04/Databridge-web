@@ -1,0 +1,5 @@
+{
+  "name": "DataBridge",
+  "description": "P2P file transfer between devices using WebRTC and QR code pairing.",
+  "requestFramePermissions": ["camera"]
+}
